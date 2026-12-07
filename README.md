@@ -4,4 +4,4 @@
 
 - **Languages & Tools:** Python, JavaScript, TypeScript, HTML, CSS, MySQL, Git
 - **Currently Working On:** Live Code Visualizer & personal portfolio
-- **Connect:** [LinkedIn](#) | [Portfolio](#)
+- **Connect:** [LinkedIn](https://www.linkedin.com/in/farrah-amin-747525453/) | [Portfolio](#)
